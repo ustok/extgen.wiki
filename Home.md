@@ -1,5 +1,16 @@
-Welcome to extgen wiki!
+
+Welcome to the ExtGen wiki!
+
+**What is it?**
 
 Extgen is an Eclipse tool to generate Java code to conveniently read extensions for your own extension-points.
 
-We started the project back in 2012 on http://www.ustok.org/cms/index.php/extgen.
+
+**Where can I find information on the tool?**
+
+Tool information: http://ustokweb.atlassian.net/wiki/display/TOOLS/ExtGen
+
+
+**Were can I find information on the code?**
+
+See the [DevDoc](DevDoc) for more.
