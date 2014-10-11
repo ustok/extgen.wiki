@@ -1,10 +1,15 @@
-#1 Using Acceleo
+# How to commit changes
+Please use the format `#<issue number>: <short change description>`.
+
+Example: `#24: Fixed problem with method foobar(). The bar was missing.`
+
+# Using Acceleo
 
 ExtGen uses Acceleo - see [https://www.eclipse.org/acceleo/](https://www.eclipse.org/acceleo/) - for Java code generation.
 
 The template files (mtl) are compiled by Acceleo to xmi files (emtl). For this, you need to have the Acceleo SDK installed in your Eclipse.
 
-### Build problems regarding tycho
+## Build problems regarding tycho
 
 When built using Maven tycho, the emtl files were missing in the built jars. To solve this problem, we use a workaround of having an additional source folder "src/emtl" in the core plug-in which contains all the emtl files from the latest local build.
 
