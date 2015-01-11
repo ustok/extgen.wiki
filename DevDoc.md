@@ -22,3 +22,5 @@ There is an `extgen_test` job on Jenkins. It is set up to...
 - fetch the built updatesite (built by job `extgen_build` from the dev repo location
 - run the acceptance tests (in its own local maven repository (to make sure the deployed build is tested an no locally built code).
 
+*Note*: The Jenkins server currently doesn't support SWTBot tests at the moment. The SWTBot tests will be failing unless this has been fixed.
+
