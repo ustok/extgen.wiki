@@ -15,3 +15,10 @@ When built using Maven tycho, the emtl files were missing in the built jars. To 
 
 **The workaround is error-prone** because the developer has to manually make sure that the right compilation unit for an mtl file is available.
 **We should get to a proper solution in the future.**
+
+## Running acceptance tests
+
+There is an `extgen_test` job on Jenkins. It is set up to...
+- fetch the built updatesite (built by job `extgen_build` from the dev repo location
+- run the acceptance tests (in its own local maven repository (to make sure the deployed build is tested an no locally built code).
+
