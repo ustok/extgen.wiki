@@ -1,4 +1,4 @@
-## Create the Extension Resolver API
+## Creating the Extension Resolver API
 1. Select your plug-in with the extension point(s) you want to access the extensions for.
 2. Go to "New" -> "Other..." -> "Extension Resolver"
 3. Follow the wizard's intructions
