@@ -9,7 +9,7 @@ The extension resolver code will be generated into the source folder you've spec
 Let's assume you have a user manager plug-in.
 You've created an extension point to contribute exporters that export users to some target. Each exporter has a name, a description and can define several targets.
 
-In this case ExtGen creates a resolver class by the name of `<name of the extension point>Resolver`.
+ExtGen creates a resolver class by the name of `<name of the extension point>Resolver` - in this case `ExportersExtensionResolver`.
 It also creates a bean class for every node in your extension point.
 
 The resolver code created could be used like this:
