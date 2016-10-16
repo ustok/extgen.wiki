@@ -10,7 +10,7 @@ Let's assume you have a user manager plug-in.
 You've created an extension point to contribute exporters that export users to some target. Each exporter has a name, a description and can define several targets.
 
 ExtGen creates a resolver class by the name of `<name of the extension point>Resolver` - in this case `ExportersExtensionResolver`.
-It also creates a bean class for every node in your extension point.
+It also creates an accessor class for every node in your extension point - e.g. `Exporter`, `WorkspaceTarget`, ...
 
 The resolver code created could be used like this:
 
