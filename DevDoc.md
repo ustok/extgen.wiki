@@ -9,7 +9,7 @@ ExtGen uses Acceleo - see [https://www.eclipse.org/acceleo/](https://www.eclipse
 
 The template files (mtl) are compiled by Acceleo to xmi files (emtl). For this, you need to have the Acceleo SDK installed in your Eclipse.
 
-## Build problems regarding tycho
+## Build problem regarding tycho: Missing emtl Files
 
 When built using Maven tycho, the emtl files were missing in the built jars. To solve this problem, we use a workaround of having an additional source folder "src/emtl" in the core plug-in which contains all the emtl files from the latest local build.
 
@@ -17,10 +17,9 @@ When built using Maven tycho, the emtl files were missing in the built jars. To 
 **We should get to a proper solution in the future.**
 
 ## Running acceptance tests
+The acceptance tests are not included in the root build pom.
+This is because there's currently no way to run those with Travis.
 
-There is an `extgen_test` job on Jenkins. It is set up to...
-- fetch the built updatesite (built by job `extgen_build` from the dev repo location
-- run the acceptance tests (in its own local maven repository (to make sure the deployed build is tested an no locally built code).
+Workaround is to run the acceptance tests after having built (and/or installed) ExtGen.
 
-*Note*: The Jenkins server currently doesn't support SWTBot tests at the moment. The SWTBot tests will be failing unless this has been fixed.
 
